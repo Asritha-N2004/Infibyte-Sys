@@ -129,7 +129,7 @@ export function layout({ path, title, description, body }) {
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${documentTitle}</title><meta name="description" content="${metadataDescription}">
-<meta name="theme-color" content="#23364A"><meta property="og:type" content="website"><meta property="og:title" content="${metadataTitle}"><meta property="og:description" content="${metadataDescription}">
+<meta name="theme-color" content="#23364A"><meta property="og:type" content="website"><meta property="og:title" content="${documentTitle}"><meta property="og:description" content="${metadataDescription}">
 ${isHome ? `<link rel="canonical" href="${homeUrl}">
 <meta property="og:url" content="${homeUrl}"><meta property="og:site_name" content="Infibyte Systems">
 <meta property="og:image" content="${homeImage}"><meta property="og:image:alt" content="${homeImageAlt}">
