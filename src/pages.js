@@ -119,6 +119,7 @@ export function layout({ path, title, description, body }) {
   const isHome = path === '/'
   const escapeMetadata = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
   const metadataTitle = escapeMetadata(isHome ? title : title + ' | Infibyte Systems')
+  const documentTitle = isHome ? 'Infibyte Systems' : metadataTitle
   const metadataDescription = escapeMetadata(description)
   const homeUrl = 'https://infibyte.vercel.app/'
   const homeImage = homeUrl + 'visuals/editorial/cloud-network-1024.webp'
@@ -127,7 +128,7 @@ export function layout({ path, title, description, body }) {
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${metadataTitle}</title><meta name="description" content="${metadataDescription}">
+<title>${documentTitle}</title><meta name="description" content="${metadataDescription}">
 <meta name="theme-color" content="#23364A"><meta property="og:type" content="website"><meta property="og:title" content="${metadataTitle}"><meta property="og:description" content="${metadataDescription}">
 ${isHome ? `<link rel="canonical" href="${homeUrl}">
 <meta property="og:url" content="${homeUrl}"><meta property="og:site_name" content="Infibyte Systems">
