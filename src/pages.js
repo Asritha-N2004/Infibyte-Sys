@@ -116,13 +116,24 @@ function menu({ label, introduction, overview, items }) {
 }
 
 export function layout({ path, title, description, body }) {
-  const metadataTitle = title + ' | Infibyte Systems'
+  const isHome = path === '/'
+  const escapeMetadata = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+  const metadataTitle = escapeMetadata(isHome ? title : title + ' | Infibyte Systems')
+  const metadataDescription = escapeMetadata(description)
+  const homeUrl = 'https://infibyte.vercel.app/'
+  const homeImage = homeUrl + 'visuals/editorial/cloud-network-1024.webp'
+  const homeImageAlt = 'A glowing computing core connected to cloud and server modules'
   const current = target => path === target ? ' aria-current="page"' : path.startsWith(target) && target !== '/' ? ' aria-current="location"' : ''
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${metadataTitle}</title><meta name="description" content="${description}">
-<meta name="theme-color" content="#23364A"><meta property="og:type" content="website"><meta property="og:title" content="${metadataTitle}"><meta property="og:description" content="${description}">
+<title>${metadataTitle}</title><meta name="description" content="${metadataDescription}">
+<meta name="theme-color" content="#23364A"><meta property="og:type" content="website"><meta property="og:title" content="${metadataTitle}"><meta property="og:description" content="${metadataDescription}">
+${isHome ? `<link rel="canonical" href="${homeUrl}">
+<meta property="og:url" content="${homeUrl}"><meta property="og:site_name" content="Infibyte Systems">
+<meta property="og:image" content="${homeImage}"><meta property="og:image:alt" content="${homeImageAlt}">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${metadataTitle}"><meta name="twitter:description" content="${metadataDescription}">
+<meta name="twitter:image" content="${homeImage}"><meta name="twitter:image:alt" content="${homeImageAlt}">` : ''}
 ${path === '/404.html' ? '<meta name="robots" content="noindex">' : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><script type="module" src="/client.js"></script>
 </head><body>
@@ -452,8 +463,8 @@ function projectDetailPage(project) {
 
 export const pages = [
   {
-    path: '/', title: 'IT Services & Certification Practice',
-    description: 'Explore IT services and independent certification practice courses from Infibyte Systems Private Limited.',
+    path: '/', title: 'Infibyte Systems | IT Solutions & Technology Services',
+    description: 'Explore IT solutions from Infibyte Systems, including web and software development, AI and machine learning, data analytics, cloud and DevOps, and IT consulting.',
     body: `<section class="hero home-hero"><div class="wrap hero-inner">
       <div class="hero-copy"><h1>IT services and practical tech learning.</h1><p>Explore Infibyte’s IT service areas and independent certification practice resources for students, professionals and teams.</p>
       <div class="hero-actions">${link('/courses/', 'Explore Courses', 'button light')}${link('/services/', 'Explore Services', 'button outline')}</div></div>
