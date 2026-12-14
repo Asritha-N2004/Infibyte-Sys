@@ -466,7 +466,7 @@ export const pages = [
     path: '/', title: 'Infibyte Systems | IT Solutions & Technology Services',
     description: 'Explore IT solutions from Infibyte Systems, including web and software development, AI and machine learning, data analytics, cloud and DevOps, and IT consulting.',
     body: `<section class="hero home-hero"><div class="wrap hero-inner">
-      <div class="hero-copy"><h1>IT services and practical tech learning.</h1><p>Explore Infibyte’s IT service areas and independent certification practice resources for students, professionals and teams.</p>
+      <div class="hero-copy"><span class="home-brand-label">Infibyte Systems</span><h1>IT services and practical tech learning.</h1><p>Explore Infibyte’s IT service areas and independent certification practice resources for students, professionals and teams.</p>
       <div class="hero-actions">${link('/courses/', 'Explore Courses', 'button light')}${link('/services/', 'Explore Services', 'button outline')}</div></div>
       <div class="hero-stage"><div class="hero-art visual-frame">
         <img src="/visuals/editorial/cloud-network-1024.webp" srcset="/visuals/editorial/cloud-network-600.webp 600w, /visuals/editorial/cloud-network-1024.webp 1024w" sizes="(max-width: 700px) 92vw, (max-width: 1300px) 46vw, 580px" width="1024" height="1024" alt="Frosted-glass data paths connect a glowing computing core to cloud and server modules" fetchpriority="high" decoding="async">

@@ -247,6 +247,7 @@ article:hover .tile-icon svg { transform:scale(1.13) }
 
 .home-hero .hero-inner { min-height:auto; padding-block:clamp(2rem,4.7vw,4.2rem) }
 .home-hero .hero-copy { animation:none }
+.home-brand-label { display:block; margin-bottom:.75rem; color:var(--line); font-size:1.125rem; font-weight:700 }
 .home-hero h1 { font-size:clamp(2.5rem,5.4vw,4.8rem); max-width:15ch }
 .home-hero .hero-art { aspect-ratio:1.16 }
 .home-about { gap:clamp(1.5rem,7vw,6rem) }
