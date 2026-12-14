@@ -1,0 +1,10 @@
+.git/
+.vercel/
+node_modules/
+.site/
+dist/
+.tooling/
+.pnpm-store/
+brand-identity/
+.env
+.env.*

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 108" role="img" aria-labelledby="title">
+  <title id="title">Infibyte Systems Private Limited</title>
+  <desc>Custom letterforms share angled cuts. The F becomes the compact signature.</desc>
+  <g transform="translate(52 1)"><path fill="#23364A" fill-rule="evenodd" d="M14 8h40l-9 10H25v12h23l-9 10H25v16H14Z"/>
+    <path fill="#52677F" d="M25 30h23l-9 10H25Z"/></g>
+  <g transform="translate(12 68) scale(.8)"><path fill="#23364A" fill-rule="evenodd" transform="translate(0 0) scale(1 1)" d="M0 0h6v25H0z M11 0h5l13 15.7V0h5.3v25h-5L16.4 9.4V25H11z M40 0h20v5H45.8v5.8h11.5l-2.3 4.8h-9.2V25H40z M65 0h6v25h-6z M77 0h13.6c6 0 9.3 2.4 9.3 6.3 0 2.3-1.2 4.1-3.5 5.2 3.1 1 4.8 3.1 4.8 6.1 0 4.6-3.8 7.4-10.1 7.4H77zm5.7 4.7v4.9h7.5c2.6 0 3.9-.9 3.9-2.4 0-1.7-1.3-2.5-3.9-2.5zm0 9.5v6.1h8c3 0 4.6-1 4.6-3s-1.6-3.1-4.6-3.1z M103 0h6.6l6.9 9.5L124 0h6.6l-11 15.1V25h-5.9V15.1z M133 0h22.4l-3.4 5.2h-5V25h-5.9V5.2H133z M159.7 0H180v5h-14.5v5.1h11l-2.2 4.7h-8.8V20H180v5h-20.3z"/>
+  <g fill="none" stroke="#52677F" stroke-width="1.06" stroke-linecap="round" stroke-linejoin="round" transform="translate(0.6 34) scale(1.285 1.22)">
+    <path transform="translate(0.00 0)" d="M3.5.55C2.75-.18.2-.34.2 1.19c0 1.57 3.35.65 3.35 2.46C3.55 5.15.96 5.35 0 4.33"/>
+    <path transform="translate(6.50 0)" d="M0 0l1.85 2.53L3.7 0M1.85 2.53V5"/>
+    <path transform="translate(13.00 0)" d="M3.5.55C2.75-.18.2-.34.2 1.19c0 1.57 3.35.65 3.35 2.46C3.55 5.15.96 5.35 0 4.33"/>
+    <path transform="translate(19.50 0)" d="M0 0h3.7M1.85 0v5"/>
+    <path transform="translate(26.00 0)" d="M3.55 0H0v5h3.55M0 2.42h2.95"/>
+    <path transform="translate(32.35 0)" d="M0 5V0l2.25 2.85L4.5 0v5"/>
+    <path transform="translate(39.65 0)" d="M3.5.55C2.75-.18.2-.34.2 1.19c0 1.57 3.35.65 3.35 2.46C3.55 5.15.96 5.35 0 4.33"/>
+    <path transform="translate(51.95 0)" d="M0 5V0h2c2.25 0 2.25 2.63 0 2.63H0"/>
+    <path transform="translate(58.45 0)" d="M0 5V0h2c2.25 0 2.25 2.63 0 2.63H0m1.83 0L3.8 5"/>
+    <path transform="translate(65.05 0)" d="M.35 0v5"/>
+    <path transform="translate(68.55 0)" d="M0 0l1.925 5L3.85 0"/>
+    <path transform="translate(75.20 0)" d="M0 5l2-5 2 5M.68 3.42h2.64"/>
+    <path transform="translate(82.00 0)" d="M0 0h3.7M1.85 0v5"/>
+    <path transform="translate(88.50 0)" d="M3.55 0H0v5h3.55M0 2.42h2.95"/>
+    <path transform="translate(100.65 0)" d="M0 0v5h3.45"/>
+    <path transform="translate(106.90 0)" d="M.35 0v5"/>
+    <path transform="translate(110.40 0)" d="M0 5V0l2.25 2.85L4.5 0v5"/>
+    <path transform="translate(117.70 0)" d="M.35 0v5"/>
+    <path transform="translate(121.20 0)" d="M0 0h3.7M1.85 0v5"/>
+    <path transform="translate(127.70 0)" d="M3.55 0H0v5h3.55M0 2.42h2.95"/>
+    <path transform="translate(134.05 0)" d="M0 5V0h1.4C4.88 0 4.88 5 1.4 5Z"/>
+  </g></g>
+</svg>

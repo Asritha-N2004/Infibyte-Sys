@@ -1,0 +1,52 @@
+export const industryGuides = {
+  healthcare: {
+    introduction: 'Practice information security and data governance decisions in scenarios involving sensitive information.',
+    scenario: 'Imagine a team needs to share a reporting dataset across departments. Consider what each group needs to see, which fields can be omitted and how access decisions could be reviewed.',
+    focus: ['Assess who needs access to sensitive information.', 'Compare safeguards against a stated risk.', 'Identify what evidence would show that a safeguard is working.'],
+    services: ['cybersecurity-solutions', 'it-consulting-support'],
+    alt: 'White clinical case file with an embossed cross and a frosted blue protective panel',
+  },
+  'banking-finance': {
+    introduction: 'Use security practice scenarios to explore risk, controls and the evidence behind technology decisions.',
+    scenario: 'A team is reviewing access for a reporting application after a change in responsibilities. Work through which permissions need review and what evidence would support that review.',
+    focus: ['Identify the risk associated with a change in access.', 'Compare preventive and detective controls.', 'Practice explaining why the evidence supports a conclusion.'],
+    services: ['cybersecurity-solutions', 'data-analytics-business-intelligence'],
+    alt: 'Three stacks of blank satin discs in front of ascending slate-blue ledger panels',
+  },
+  education: {
+    introduction: 'Find independent certification practice resources for individual study or group revision.',
+    scenario: 'A study group is preparing for the same exam and members have different levels of familiarity with the topics. Choose a shared practice scenario, compare answers and identify concepts to revisit together.',
+    focus: ['Choose practice questions that match learning goals.', 'Use timed sessions to check pacing.', 'Review explanations to plan the next study session.'],
+    services: ['web-development', 'it-consulting-support'],
+    alt: 'An open white book resting on two slate-blue books',
+  },
+  'retail-ecommerce': {
+    introduction: 'Explore cloud application decisions that matter when an online service faces changing demand.',
+    scenario: 'An online store expects a short surge in traffic. Compare ways to keep essential paths available and decide which signals would help the team spot a problem early.',
+    focus: ['Reason through changing capacity needs.', 'Identify how service dependencies affect availability.', 'Compare recovery and monitoring trade-offs.'],
+    services: ['web-development', 'cloud-computing-devops'],
+    alt: 'A white shopping bag and packaged goods displayed in a slate-blue retail shelf',
+  },
+  manufacturing: {
+    introduction: 'Explore data pipelines, data quality and monitoring concepts through operational reporting scenarios.',
+    scenario: 'A reporting team receives periodic records from several production systems. Consider how to handle late data, identify missing records and communicate which reports are current.',
+    focus: ['Compare batch and streaming approaches.', 'Plan checks for missing or delayed data.', 'Consider how to monitor the reliability of a pipeline.'],
+    services: ['data-analytics-business-intelligence', 'software-development'],
+    alt: 'A slate-blue industrial arm and a conveyor carrying white ceramic components',
+  },
+  'it-technology': {
+    introduction: 'Build familiarity with software testing, release decisions and technical certification topics.',
+    scenario: 'A team is preparing a software update. Use a practice scenario to identify the behaviours most likely to be affected and decide what evidence would support the release decision.',
+    focus: ['Select test cases based on change and risk.', 'Record defects so another person can reproduce them.', 'Practice reasoning through readiness and remaining uncertainty.'],
+    services: ['software-development', 'cloud-computing-devops'],
+    alt: 'Two slate-blue server modules beside a frosted glass cube',
+  },
+  'logistics-supply-chain': {
+    introduction: 'An illustrative guide to practicing data reconciliation and reporting decisions in logistics workflows.',
+    scenario: 'Imagine a distribution team receives inventory updates at different times from two facilities. Consider how the team should flag stale records, compare counts and explain discrepancies before sharing a report.',
+    focus: ['Decide which records can be compared reliably.', 'Identify missing or late updates.', 'Communicate uncertainty and follow-up actions in a report.'],
+    services: ['data-analytics-business-intelligence', 'software-development'],
+    alt: 'A white freight container above two directional routes on a slate-blue platform',
+    imageWidths: [320, 412],
+  },
+}

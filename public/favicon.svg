@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68" role="img" aria-labelledby="brand-title">
+  <title id="brand-title">Infibyte Systems Private Limited</title>
+  <desc>A woven infinity symbol with digital modules on the left and a continuous ribbon on the right.</desc>
+  <g transform="translate(0 4)"><style>
+    @media (prefers-color-scheme: dark) {
+      .ribbon-start { stop-color:#EDF2F7 }
+      .ribbon-end { stop-color:#FFFFFF }
+      .module { fill:#FFFFFF }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ribbon" x1="6" y1="19" x2="63" y2="40" gradientUnits="userSpaceOnUse">
+      <stop class="ribbon-start" stop-color="#52677F"/>
+      <stop class="ribbon-end" offset="1" stop-color="#23364A"/>
+    </linearGradient>
+  </defs>
+  <path d="M12.2 20.6C6.7 23.2 4.4 30.1 7.5 36C11.2 43.1 19.8 44.9 25.8 39.2L42.4 23.3C49.9 16.1 61.5 21 61.5 31.4C61.5 42.1 50 47.1 42.4 39.8L39.6 37.1 M27.9 25.7L24.7 22.7" fill="none" stroke="url(#ribbon)" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="module" x="15.5" y="16.4" width="5.4" height="5.4" rx="1.1" fill="#52677F"/></g>
+</svg>
